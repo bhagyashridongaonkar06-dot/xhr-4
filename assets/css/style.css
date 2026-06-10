@@ -1,0 +1,26 @@
+.card{
+    border : 3px double tomato;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    margin: 10px;
+    flex :1;
+    height : 100%;
+    background-color: ghostwhite;
+    color : white;
+    transition: all .7s linear;
+}
+
+.card:hover{
+    background-color: white;
+    color: black;
+    transform: translate(12px);
+}
+
+body{
+    background-color:lightgrey;
+}
+
+
+
+
